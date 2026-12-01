@@ -1,0 +1,10 @@
+{
+  "name": "mastra-evals-negated-matchers-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "vitest run" },
+  "devDependencies": {
+    "@mastra/evals": "1.10.12",
+    "vitest": "4.1.12"
+  }
+}
